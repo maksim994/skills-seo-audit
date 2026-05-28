@@ -10,11 +10,23 @@
 
 ## Cloud Agents
 
-1. Подключите этот репозиторий в Cursor (GitHub).
-2. Откройте [cursor.com/agents](https://cursor.com/agents), выберите репо.
-3. Промпт: `/seo-audit https://your-site.ru/`
+Репозиторий: **https://github.com/maksim994/skills-seo-audit** (ветка `main`).
 
-Настройка окружения и секретов: [Cloud Agents dashboard](https://cursor.com/dashboard/cloud-agents).
+### Если репо не видно в dashboard
+
+Переподключение в Cursor **не всегда** обновляет доступ GitHub App. Сделайте на **github.com**:
+
+1. [github.com/settings/installations](https://github.com/settings/installations) → приложение **Cursor** → **Configure**
+2. **Repository access** → «All repositories» **или** явно добавьте `skills-seo-audit`
+3. Сохраните, подождите 1–2 мин, обновите [cloud-agents dashboard](https://cursor.com/dashboard/cloud-agents)
+
+В поиске вводите `skills-seo-audit` (не `seo-audit`).
+
+### Запуск без Environment
+
+На [cursor.com/agents](https://cursor.com/agents) → New Agent → выберите репозиторий вручную → промпт `/seo-audit https://your-site.ru/`
+
+Настройка окружения: [Cloud agent setup](https://cursor.com/docs/cloud-agent/setup).
 
 ## Структура
 

@@ -1,0 +1,3 @@
+{
+  "install": "pip install -r .cursor/skills/technical-seo-audit-pipeline/scripts/requirements.txt"
+}
