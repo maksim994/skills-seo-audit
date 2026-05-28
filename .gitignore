@@ -1,0 +1,14 @@
+.DS_Store
+.env
+.env.*
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+
+# Client audit outputs (generated per run)
+deliverables/*
+!deliverables/.gitkeep
+
+# Local reference files
+*.docx
