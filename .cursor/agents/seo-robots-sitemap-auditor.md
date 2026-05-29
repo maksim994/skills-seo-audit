@@ -1,7 +1,7 @@
 ---
 background: false
 name: seo-robots-sitemap-auditor
-model: composer-2.5[]
+model: composer-2.5
 description: Technical SEO subagent for robots.txt, sitemap.xml, crawl directives, and indexable garbage URLs (GET params, pagination). Use for crawl policy audits.
 readonly: true
 ---

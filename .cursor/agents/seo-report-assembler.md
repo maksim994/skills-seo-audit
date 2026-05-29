@@ -1,7 +1,7 @@
 ---
 background: false
 name: seo-report-assembler
-model: composer-2.5[]
+model: composer-2.5
 description: Assembles final Russian technical SEO audit report from subagent JSON handoffs. Writes Markdown, JSON and DOCX deliverables. Use after all audit subagents complete.
 ---
 

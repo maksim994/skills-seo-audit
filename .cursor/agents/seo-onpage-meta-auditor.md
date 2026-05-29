@@ -1,7 +1,7 @@
 ---
 background: true
 name: seo-onpage-meta-auditor
-model: composer-2.5[]
+model: composer-2.5
 description: Technical SEO subagent for Title, Description, H1 duplicates, missing headings,and multiple H1 issues. Use when auditing on-page meta at scale.
 readonly: true
 ---

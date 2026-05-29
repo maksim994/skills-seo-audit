@@ -1,7 +1,7 @@
 ---
 background: true
 name: seo-duplicates-links-auditor
-model: composer-2.5[]
+model: composer-2.5
 description: Technical SEO subagent for broken links, physical duplicate content, and internal redirect chains. Use for link integrity and duplicate page audits.
 readonly: true
 ---

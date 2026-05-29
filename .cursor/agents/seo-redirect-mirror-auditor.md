@@ -1,7 +1,7 @@
 ---
 background: false
 name: seo-redirect-mirror-auditor
-model: composer-2.5[]
+model: composer-2.5
 description: Technical SEO subagent for mirror, www/https redirects, trailing slash, index.php, 404 response codes, and clean URLs. Use proactively for redirect audits.
 readonly: true
 ---

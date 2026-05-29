@@ -1,7 +1,7 @@
 ---
 name: seo-ux-schema-auditor
 description: Technical SEO subagent for page speed signals, mobile usability, Schema.org, favicon, breadcrumbs, and manual trust checks. Use for UX and markup audits.
-model: fast
+model: composer-2.5
 readonly: true
 background: false
 ---
